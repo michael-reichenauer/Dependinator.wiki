@@ -1,4 +1,4 @@
-Dependinator är lite som Google Maps, fast för program. Dependinator visualiserar strukturer och beroenden i ett program för att ge en överblick och underlätta att undersöka vilka beroende som finns. 
+Dependinator är lite som Google Maps, fast för program. Dependinator visualiserar strukturer i ett program för att ge en överblick och underlätta att undersöka vilka beroende som finns. 
 
 Senaste versionen finns på:
 * https://github.com/michael-reichenauer/Dependinator/releases/latest
