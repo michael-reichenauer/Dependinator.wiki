@@ -1,5 +1,3 @@
-# Dependinator
-
 Dependinator är lite som Google Maps, fast för program. Dependinator visualisera strukturer och beroenden mellan olika delar av ett program för att ge en överblick och göra det lättare att undersöka vilka beroende som finns. 
 
 Senaste versionen finns på:
