@@ -3,14 +3,14 @@
 Dependinator är lite som Google Maps, fast för program. Dependinator visualisera strukturer och beroenden mellan olika delar av ett program för att ge en överblick och göra det lättare att undersöka vilka beroende som finns. 
 
 Senaste versionen finns på:
-* https://git* hub.com/michael-reichenauer/Dependinator/releases/latest
+* https://github.com/michael-reichenauer/Dependinator/releases/latest
 
-Denna version är mest tänkt att visa grundläggande concept. Jag tar mycket gärna emot feedback, stort som smått. 
+Denna version är tänkt att visa grundläggande concept. Jag tar mycket gärna emot feedback, stort som smått. 
 
 ## Översikt
-Genom att zooma in och ut och in kan man röra sig från att se en översikt av högnivå moduler ner till att se enskilda metoder och dekompilerad kod. Förutom den visuella modellen finns även en Dependency Explorer där man kan utforska beroenden mellan delar. 
+Ungefär som med ett kart program, kan man genom att zooma in och ut och in röra sig från att se en översikt av högnivå moduler ända ner till att se enskilda metoder och dekompilerad kod. På varje nivå ser man en översikt över vilka beroende en del har till andra delar. Förutom den visuella modellen finns även en Dependency Explorer där man kan utforska beroenden mellan delar i detalj. 
   
-Programmet fungerar genom att skanna .NET assemblies där typer och byte kod analyseras för att skapa en modell. Modellen byggs upp lite så som man ofta gör när man ombeds att rita upp en programstruktur på en white board. Många ritar ett antal hierarkiska fyrkanter med linjer mellan som representerar beroenden. En linje representerar alla beroenden från en modul till en annan. Men genom att zooma eller använda Dependency Explorer kan detaljerna sedan undersökas.  
+Programmet fungerar genom att skanna .NET assemblies (andra plugins är planerade) där typer och byte kod analyseras för att skapa en modell. Modellen byggs upp lite så som många ofta gör när de ombeds att rita upp en programstruktur på en whiteboard. Ofta ritas ett antal hierarkiska fyrkanter med linjer mellan som representerar beroenden. En linje representerar alla beroenden från en modul till en annan. Men genom att zooma eller använda Dependency Explorer kan detaljerna sedan undersökas.  
 
 ## Öppna projekt
 Om man vill testa lite snabbt, så kan man trycka på "Open Example Project" som öppnare en model av själva Dependinator programmet. 
