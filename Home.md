@@ -3,7 +3,7 @@
 Dependinator är lite som Google Maps, fast för program. Dependinator visualisera strukturer och beroenden mellan olika delar av ett program för att ge en överblick och göra det lättare att undersöka vilka beroende som finns. 
 
 Senaste versionen finns på:
-https://github.com/michael-reichenauer/Dependinator/releases/latest
+* https://git* hub.com/michael-reichenauer/Dependinator/releases/latest
 
 Denna version är mest tänkt att visa grundläggande concept. Jag tar mycket gärna emot feedback, stort som smått. 
 
