@@ -1,9 +1,16 @@
 Dependinator visualize program structure and dependencies in a map-like interface to make it easier to understand and refactor the architecture.
-## Section Headings
-* [How to start using Dependinator?](#how-to-start-using-dependinator)
-* [How to tryout Dependinator with the built-in example model](#how-to-tryout-dependinator-with-the-built-in-example-model)?
+## Table of Contents
+  * [How to start using Dependinator](#how-to-start-using-dependinator)
+  * [How to tryout Dependinator with the included example model](#how-to-tryout-dependinator-with-the-included-example-model)
+  * [How to adjust the model layout](#how-to-adjust-the-model-layout)
+  * [How to use the node toolbar buttons](#how-to-use-the-node-toolbar-buttons)
+  * [How to use the Dependency Explorer](#how-to-use-the-dependency-explorer)
+  * [How to show the source code](#how-to-show-the-source-code)
+  * [How to use the](#how-to-use-the)
+  * [How to hide/suppress nodes and dependencies](#how-to-hide-suppress-nodes-and-dependencies)
+  * [How to Search and go to a node](#how-to-search-and-go-to-a-node)
+  * [How to show hidden nodes](#how-to-show-hidden-nodes)
 
-## Sections
 ### How to start using Dependinator
 Install he [latest release](https://github.com/michael-reichenauer/Dependinator/releases/latest) and start the application. Click on the "Open File" link and select a .Net exe or dll file or a Visual Studion .sln file. Dependinator will parse the assemblies and show the structure of the code, with lines representing references/dependencies.
 
