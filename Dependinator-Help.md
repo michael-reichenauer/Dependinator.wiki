@@ -11,29 +11,17 @@ Dependinator visualize program structure and dependencies in a map-like interfac
   * [How to Search and go to a node](#how-to-search-and-go-to-a-node)
   * [How to show hidden nodes](#how-to-show-hidden-nodes)
 
+## Start 
 ### How to start using Dependinator
 Install he [latest release](https://github.com/michael-reichenauer/Dependinator/releases/latest) and start the application. Click on the "Open File" link and select a .Net exe or dll file or a Visual Studion .sln file. Dependinator will parse the assemblies and show the structure of the code, with lines representing references/dependencies.
 
 ### How to tryout Dependinator with the included example model
 I you just want to tryout Dependinator, there is an "Open example model" link in the open model view, which will open the included example model (of the Dependinator.exe). 
 
+## Use the model view 
 ### How to adjust the model layout
 * Click on a node and drag it
 * Click a line and drag the line
-
-### How to use the node toolbar buttons
-Clicking on a node will show a toolbar with some useful buttons. These are:
-* Increase node size. Often used to make an important node mor visible
-* Decrease node size, used to make a node less visible
-* Show Dependency Explorer, used to explore references to and from that node and its sub nodes.
-* Show source, for types and members, the source code can be shown.
-
-### How to use the Dependency Explorer
-
-### How to show the source code
- 
-
-### How to use the 
 ### How to hide/suppress nodes and dependencies
 A project often has code that is necessary, but very interesting from a dependency view point. E.g. utility functions. These might be references from al over the system and would make the model unnecessary complex. These nodes can be hidden/dimmed by use the nodes menu toolbar button and select "Hide ...". The node will be grayed and and all references to the nodes and its children will be hidden as well.
 
@@ -42,3 +30,36 @@ A project often has code that is necessary, but very interesting from a dependen
 ### How to show hidden nodes
 Nodes (and dependencies) that have been hidden can be shown by either select the hidden node and use the nodes menu toolbar button and select "Show ..." or select the node in the main window menu toolbar button in the "Show hidden ..." sub-meny.
   
+### How to use the node toolbar buttons
+Clicking on a node will show a toolbar with some useful buttons. These are:
+* Increase node size. Often used to make an important node mor visible
+* Decrease node size, used to make a node less visible
+* Show Dependency Explorer, used to explore references to and from that node and its sub nodes.
+* Show source, for types and members, the source code can be shown.
+
+## Dependency Explorer
+The model view shows dependencies between two nodes (and their sub nodes) as one line. The Dependency Explorer (DI) window can be used to investigate these dependencies in more detail.
+
+### How to start Dependency Explorer
+The Dependency Explorer can be started by clicking on a node and then click on the "Show Dependency Explorer..." toolbar button. This will show dependencies for that node (and its sub nodes). To explore dependencies for just one line between nodes, you can right click on the line and select "Show ..."  
+
+### Switch dependency sides
+The explorer will show dependencies from one side to the other, but you can switch sides by either clicking on the "Switch Sides" tool bar button in the title bar, or by clicking o the big arrow in the description row below.
+  
+### How to use use the items toolbar buttons
+Hovering over an item in the explorer, will show a few toolbar buttons for that item, they are:
+* Toggle expand/collapse all sub items
+* Show source, which for types and members, will show the source code for that node
+* Show Dependency Explorer, which will show another explorer window based on that node 
+* Suppress dependencies, which will hide that node and its dependencies. 
+
+### Suppress/hide dependencies
+While using the Dependency Explorer, one often want to concentrate on a specific area. To temporary suppress/hide dependencies in the current window, click on the items "Suppress dependencies" toolbar button. If used on the left side, it will hide dependencies from that node and if used on the right side, dependencies to that node will be hidden. 
+
+### How suppressed/hidden dependencies
+To show hidden nodes and their dependencies, use the windows title toolbar button "Show suppressed..." to show the node again.
+
+## Show Source Code
+### How to show the source code
+ 
+ 
