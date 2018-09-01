@@ -2,7 +2,7 @@ Dependinator visualize program structure and dependencies in a map-like interfac
 ## Table of Contents
 - [Start](#start)
   * [How to start using Dependinator](#how-to-start-using-dependinator)
-  * [How to tryout Dependinator with the included example model](#how-to-tryout-dependinator-with-the-included-example-model)
+  * [How to tryout Dependinator with the included example model](#how-to-tryout-dependinator-with-the-included-example-model
 - [Use the model view](#use-the-model-view)
   * [How to adjust the model layout](#how-to-adjust-the-model-layout)
   * [How to hide/suppress nodes and dependencies](#how-to-hide-suppress-nodes-and-dependencies)
@@ -29,11 +29,16 @@ I you just want to tryout Dependinator, there is an "Open example model" link in
 ### How to adjust the model layout
 * Click on a node and drag it
 * Click a line and drag the line
+
+### How to update the model view
+Dependinator automatically monitors the source data (.net assemblies, .json) for modifications, e.g. after an compilation. Once a modification id detected, the model is updated to reflect the changes within a few seconds. You can also click on the F5 key, but that is usually not needed.
+
 ### How to hide/suppress nodes and dependencies
 A project often has code that is necessary, but very interesting from a dependency view point. E.g. utility functions. These might be references from al over the system and would make the model unnecessary complex. These nodes can be hidden/dimmed by use the nodes menu toolbar button and select "Hide ...". The node will be grayed and and all references to the nodes and its children will be hidden as well.
 
 ### How to Search and go to a node
-
+Type parts of the node name in the search field up on the right. Then select one of the alternatives and the view will pan and zoom until that node is shown. The search box also supports "Camel Case Search". E.g. Searching for "NoVM" might list names that contains text like "NodeViewModel" and "NotesViewManager".
+ 
 ### How to show hidden nodes
 Nodes (and dependencies) that have been hidden can be shown by either select the hidden node and use the nodes menu toolbar button and select "Show ..." or select the node in the main window menu toolbar button in the "Show hidden ..." sub-meny.
   
@@ -79,5 +84,7 @@ If Visual Studio is already started with the same solution as the model, Dependi
 There is a Dependinator Visual Studio extension, which supports integrating Dependinator with Visual Studio. The extension is installed during the installation of Dependinator, or if you use one of the "Open in Visual Studio..." alternatives. Once the extension is installed, thee will be an "Open in Dependinator..." tool menu item, which will start Dependinator and try to locate the node that corresponds to the active source file. You can also right-click on a file in the solution explorer.   
  
 ## Misc
-How to 
+### How to show a Go language code model
+Dependinator natively supports .NET solutions and assemblies, but also supports viewing models based on a .json files, which contain s model data. The format of these files is very simple and thus it is quite easy to create third party parsers, which parses some language files and produces json file model. An example of sucha a parser is the [depgoparser](https://github.com/michael-reichenauer/depgoparser), which parses Go files and produces a json model file.  
+
  
