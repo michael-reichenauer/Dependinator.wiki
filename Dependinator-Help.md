@@ -67,6 +67,17 @@ While using the Dependency Explorer, one often want to concentrate on a specific
 To show hidden nodes and their dependencies, use the windows title toolbar button "Show suppressed..." to show the node again.
 
 ## Show Source Code
-### How to show the source code
+For types and members it is usually possible to show the source code. Often, the actual source file can be shown and on some cases Dependinator will show the decompiled code. 
  
+### How to show the source code
+Click on a node and then click on the "Show source" tool bar button. 
+
+### How to show thew source in Visual Studio
+If Visual Studio is already started with the same solution as the model, Dependinator will send a signal to that VS instance to show the code file. Otherwise, a new window is pops up and shows the source. In the title bar, there will be a "Show in Visual Studio" button, which if pressed, will start Visual Studio for that solution and when done show the source file.
+
+### How to open Dependinator from within Visual Studio
+There is a Dependinator Visual Studio extension, which supports integrating Dependinator with Visual Studio. The extension is installed during the installation of Dependinator, or if you use one of the "Open in Visual Studio..." alternatives. Once the extension is installed, thee will be an "Open in Dependinator..." tool menu item, which will start Dependinator and try to locate the node that corresponds to the active source file. You can also right-click on a file in the solution explorer.   
+ 
+## Misc
+How to 
  
