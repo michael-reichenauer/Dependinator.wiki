@@ -2,7 +2,7 @@ Dependinator visualize program structure and dependencies in a map-like interfac
 ## Table of Contents
 - [Start](#start)
   * [How to start using Dependinator](#how-to-start-using-dependinator)
-  * [How to tryout Dependinator with the included example model](#how-to-tryout-dependinator-with-the-included-example-model)
+  * [How to tryout using the included example model](#how-to-tryout-dependinator-with-the-included-example-model)
 - [Use the model view](#use-the-model-view)
   * [How to adjust the model layout](#how-to-adjust-the-model-layout)
   * [How to update the model view](#how-to-update-the-model-view)
