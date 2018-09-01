@@ -2,9 +2,10 @@ Dependinator visualize program structure and dependencies in a map-like interfac
 ## Table of Contents
 - [Start](#start)
   * [How to start using Dependinator](#how-to-start-using-dependinator)
-  * [How to tryout Dependinator with the included example model](#how-to-tryout-dependinator-with-the-included-example-model
+  * [How to tryout Dependinator with the included example model](#how-to-tryout-dependinator-with-the-included-example-model)
 - [Use the model view](#use-the-model-view)
   * [How to adjust the model layout](#how-to-adjust-the-model-layout)
+  * [How to update the model view](#how-to-update-the-model-view)
   * [How to hide/suppress nodes and dependencies](#how-to-hide-suppress-nodes-and-dependencies)
   * [How to Search and go to a node](#how-to-search-and-go-to-a-node)
   * [How to show hidden nodes](#how-to-show-hidden-nodes)
@@ -17,6 +18,10 @@ Dependinator visualize program structure and dependencies in a map-like interfac
   * [How suppressed/hidden dependencies](#how-suppressed-hidden-dependencies)
 - [Show Source Code](#show-source-code)
   * [How to show the source code](#how-to-show-the-source-code)
+  * [How to show thew source in Visual Studio](#how-to-show-thew-source-in-visual-studio)
+  * [How to open Dependinator from within Visual Studio](#how-to-open-dependinator-from-within-visual-studio)
+- [Misc](#misc)
+  * [How to show a Go language code model](#how-to-show-a-go-language-code-model)
 
 ## Start 
 ### How to start using Dependinator
