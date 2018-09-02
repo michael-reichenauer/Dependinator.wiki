@@ -2,14 +2,15 @@ Dependinator visualizes code structure and dependencies in a map-like interface 
 ## Table of Contents
 - [Start](#start)
   * [How to start using Dependinator](#how-to-start-using-dependinator)
-  * [How to tryout using the included example model](#how-to-tryout-dependinator-with-the-included-example-model)
+  * [How to tryout using the included example model](#how-to-tryout-using-the-included-example-model)
+  * [How to show recently used models](#how-to-show-recently-used-models)
 - [Use the model view](#use-the-model-view)
-  * [How to adjust the model layout](#how-to-adjust-the-model-layout)
+  * [How to customize the model layout](#how-to-customize-the-model-layout)
+  * [How to use the node toolbar buttons](#how-to-use-the-node-toolbar-buttons)
   * [How to update the model view](#how-to-update-the-model-view)
   * [How to hide/suppress nodes and dependencies](#how-to-hide-suppress-nodes-and-dependencies)
-  * [How to Search and go to a node](#how-to-search-and-go-to-a-node)
   * [How to show hidden nodes](#how-to-show-hidden-nodes)
-  * [How to use the node toolbar buttons](#how-to-use-the-node-toolbar-buttons)
+  * [How to Search and go to a node](#how-to-search-and-go-to-a-node)
 - [Dependency Explorer](#dependency-explorer)
   * [How to start Dependency Explorer](#how-to-start-dependency-explorer)
   * [Switch dependency sides](#switch-dependency-sides)
@@ -22,6 +23,7 @@ Dependinator visualizes code structure and dependencies in a map-like interface 
   * [How to open Dependinator from within Visual Studio](#how-to-open-dependinator-from-within-visual-studio)
 - [Misc](#misc)
   * [How to show a Go language code model](#how-to-show-a-go-language-code-model)
+  * [How to update Dependinator](#how-to-update-dependinator)
 
 ## Start 
 ### How to start using Dependinator
