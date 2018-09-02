@@ -77,7 +77,7 @@ While using the Dependency Explorer, one often want to concentrate on a specific
 To show hidden nodes and their dependencies, use the windows title toolbar button "Show suppressed..." to show the node again.
 
 ## Show Source Code
-For types and members it is usually possible to show the source code. Often, the actual source file can be shown and on some cases Dependinator will show the decompiled code. 
+For types and members it is possible to see the source code. Often, the actual source file can be shown and in some cases, Dependinator will show the decompiled code. 
  
 ### How to show the source code
 Click on a node and then click on the "Show source" tool bar button. 
