@@ -42,9 +42,9 @@ You can move and resize nodes to customize the layout of model, e.g. to better r
 * Click on the node and use the node toolbar buttons for more layout options.
 
 ### How to use the node toolbar buttons
-Clicking on a node will show a toolbar with some useful buttons.
+Clicking on a node will show a toolbar with some useful buttons. These are:
 [[images/node_toolbar.png]]
-These are:
+
 * Increase node size. Often used to make an important node mor visible
 * Decrease node size, used to make a node less visible
 * Show Dependency Explorer, used to explore references to and from that node and its sub nodes.
