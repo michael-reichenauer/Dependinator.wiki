@@ -19,7 +19,7 @@ Dependinator visualizes code structure and dependencies in a map-like interface 
   * [How suppressed/hidden dependencies](#how-suppressed-hidden-dependencies)
 - [Show Source Code](#show-source-code)
   * [How to show the source code](#how-to-show-the-source-code)
-  * [How to show thew source in Visual Studio](#how-to-show-thew-source-in-visual-studio)
+  * [How to show the source in Visual Studio](#how-to-show-the-source-in-visual-studio)
   * [How to open Dependinator from within Visual Studio](#how-to-open-dependinator-from-within-visual-studio)
 - [Misc](#misc)
   * [How to show a Go language code model](#how-to-show-a-go-language-code-model)
@@ -92,7 +92,7 @@ For types and members it is possible to see the source code. Often, the actual s
 ### How to show the source code
 Click on a node and then click on the "Show source" tool bar button. 
 
-### How to show thew source in Visual Studio
+### How to show the source in Visual Studio
 If Visual Studio is already started with the same solution as the model, Dependinator will send a signal to that VS instance to show the code file. Otherwise, a new window is pops up and shows the source. In the title bar, there will be a "Show in Visual Studio" button, which if pressed, will start Visual Studio for that solution and when done show the source file.
 
 ### How to open Dependinator from within Visual Studio
