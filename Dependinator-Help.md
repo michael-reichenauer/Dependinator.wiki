@@ -90,6 +90,6 @@ There is a Dependinator Visual Studio extension, which supports integrating Depe
  
 ## Misc
 ### How to show a Go language code model
-Dependinator natively supports .NET solutions and assemblies, but also supports viewing models based on a .json files, which contain s model data. The format of these files is very simple and thus it is quite easy to create third party parsers, which parses some language files and produces json file model. An example of sucha a parser is the [depgoparser](https://github.com/michael-reichenauer/depgoparser), which parses Go files and produces a json model file.  
+Dependinator natively supports .NET solutions and assemblies, but also supports viewing models based on a .json files, which contain s model data. The format of these files is very simple and thus it is quite easy to create third party parsers, which parses some language files and produces json file model. An example of sucha a parser is the [Go parser](https://github.com/michael-reichenauer/depgoparser), which parses Go files and produces a json model file.  
 
  
