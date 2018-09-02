@@ -30,10 +30,25 @@ Install he [latest release](https://github.com/michael-reichenauer/Dependinator/
 ### How to tryout using the included example model
 I you just want to tryout Dependinator, there is an "Open example model" link in the open model view, which will open the included example model (of the Dependinator.exe). 
 
+### How to show recently used models
+Just start Dependinator and the most recently used models will be listed on in the left column. But it is even more convenient to pin Dependinator to the task bar and right click the icon to access the recent list there. 
+
 ## Use the model view 
 ### How to customize the model layout
+You can move and resize nodes to customize the layout of model, e.g. to better reflect the intention of the design. Lines can be "bent" to avoid crossing nodes.
+ 
 * Click on a node and drag it
 * Click a line and drag the line
+* Click on the node and use the node toolbar buttons for more layout options.
+
+### How to use the node toolbar buttons
+Clicking on a node will show a toolbar with some useful buttons.
+![Model View](doc/resources/node_toolbar.png)
+These are:
+* Increase node size. Often used to make an important node mor visible
+* Decrease node size, used to make a node less visible
+* Show Dependency Explorer, used to explore references to and from that node and its sub nodes.
+* Show source, for types and members, the source code can be shown.
 
 ### How to update the model view
 Dependinator automatically monitors the source data (.net assemblies, .json) for modifications, e.g. after an compilation. Once a modification id detected, the model is updated to reflect the changes within a few seconds. You can also click on the F5 key, but that is usually not needed.
@@ -41,18 +56,11 @@ Dependinator automatically monitors the source data (.net assemblies, .json) for
 ### How to hide/suppress nodes and dependencies
 A project often has code that is necessary, but very interesting from a dependency view point. E.g. utility functions. These might be references from al over the system and would make the model unnecessary complex. These nodes can be hidden/dimmed by use the nodes menu toolbar button and select "Hide ...". The node will be grayed and and all references to the nodes and its children will be hidden as well.
 
-### How to Search and go to a node
-Type parts of the node name in the search field up on the right. Then select one of the alternatives and the view will pan and zoom until that node is shown. The search box also supports "Camel Case Search". E.g. Searching for "NoVM" might list names that contains text like "NodeViewModel" and "NotesViewManager".
- 
 ### How to show hidden nodes
 Nodes (and dependencies) that have been hidden can be shown by either select the hidden node and use the nodes menu toolbar button and select "Show ..." or select the node in the main window menu toolbar button in the "Show hidden ..." sub-meny.
   
-### How to use the node toolbar buttons
-Clicking on a node will show a toolbar with some useful buttons. These are:
-* Increase node size. Often used to make an important node mor visible
-* Decrease node size, used to make a node less visible
-* Show Dependency Explorer, used to explore references to and from that node and its sub nodes.
-* Show source, for types and members, the source code can be shown.
+### How to Search and go to a node
+Type parts of the node name in the search field up on the right. Then select one of the alternatives and the view will pan and zoom until that node is shown. The search box also supports "Camel Case Search". E.g. Searching for "NoVM" might list names that contains text like "NodeViewModel" and "NotesViewManager".
 
 ## Dependency Explorer
 The model view shows dependencies between two nodes (and their sub nodes) as one line. The Dependency Explorer (DI) window can be used to investigate these dependencies in more detail.
@@ -90,6 +98,9 @@ There is a Dependinator Visual Studio extension, which supports integrating Depe
  
 ## Misc
 ### How to show a Go language code model
-Dependinator natively supports .NET solutions and assemblies, but also supports viewing models based on a .json files, which contain s model data. The format of these files is very simple and thus it is quite easy to create third party parsers, which parses some language files and produces json file model. An example of sucha a parser is the [Go parser](https://github.com/michael-reichenauer/depgoparser), which parses Go files and produces a json model file.  
+Dependinator natively supports .NET solutions and assemblies, but also supports viewing models based on a .json files, which contain s model data. The format of these files is very simple and thus it is quite easy to create third party parsers, which parses some language files and produces json file model. An example of such a parser is the [Dependinator Go parser](https://github.com/michael-reichenauer/depgoparser), which parses Go files and produces a json model file.  
+
+### How to update Dependinator
+The Dependinator application is automatically updated whenever a new release is available. 
 
  
