@@ -24,6 +24,8 @@ Dependinator visualizes code structure and dependencies in a map-like interface 
 - [Misc](#misc)
   * [How to show a Go language code model](#how-to-show-a-go-language-code-model)
   * [How to update Dependinator](#how-to-update-dependinator)
+  * [How to save the model](#how-to-save-the-model)
+  * [How to solve merge conflicts](#how-to-solve-merge-conflicts)
 
 ## Start 
 ### How to start using Dependinator
