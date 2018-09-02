@@ -31,7 +31,7 @@ Install he [latest release](https://github.com/michael-reichenauer/Dependinator/
 I you just want to tryout Dependinator, there is an "Open example model" link in the open model view, which will open the included example model (of the Dependinator.exe). 
 
 ## Use the model view 
-### How to adjust the model layout
+### How to customize the model layout
 * Click on a node and drag it
 * Click a line and drag the line
 
