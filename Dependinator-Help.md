@@ -1,4 +1,4 @@
-Dependinator visualize program structure and dependencies in a map-like interface to make it easier to understand and refactor the architecture.
+Dependinator visualizes program structure and dependencies in a map-like interface to make it easier to understand and refactor the architecture.
 ## Table of Contents
 - [Start](#start)
   * [How to start using Dependinator](#how-to-start-using-dependinator)
