@@ -105,4 +105,9 @@ Dependinator natively supports .NET solutions and assemblies, but also supports 
 ### How to update Dependinator
 The Dependinator application is automatically updated whenever a new release is available. 
 
+### How to save the model
+The model layout is automatically saved within a minute after some changes have been done. The saved file contains layout information like node size, position and line bends. The file is saved next to the data source file. E.g. for a solution, the model layout file is saved next to the solution file, with the extension ".dpnr"
+
+### How to solve merge conflicts
+In case of conflicts in the ".dpnr" file when merging or updating, you can just select one of the conflicting rows, or delete both. In the worst case, the node will be a little "off", which can be adjusted the next time. 
  
