@@ -10,7 +10,9 @@ Dependinator visualizes code structure and dependencies in a map-like interface 
   * [How to update the model view](#how-to-update-the-model-view)
   * [How to hide/suppress nodes and dependencies](#how-to-hide-suppress-nodes-and-dependencies)
   * [How to show hidden nodes](#how-to-show-hidden-nodes)
-  * [How to Search and go to a node](#how-to-search-and-go-to-a-node)
+  * [How to search and go to a node](#how-to-search-and-go-to-a-node)
+  * [How to enable node code comments](#how-to-enable-node-code-comments)
+  * [How to enable namespace node descriptions](#how-to-enable-namespace-node-descriptions)
 - [Dependency Explorer](#dependency-explorer)
   * [How to start Dependency Explorer](#how-to-start-dependency-explorer)
   * [Switch dependency sides](#switch-dependency-sides)
@@ -63,8 +65,14 @@ A project often has code that is necessary, but very interesting from a dependen
 ### How to show hidden nodes
 Nodes (and dependencies) that have been hidden can be shown by either select the hidden node and use the nodes menu toolbar button and select "Show ..." or select the node in the main window menu toolbar button in the "Show hidden ..." sub-meny.
   
-### How to Search and go to a node
+### How to search and go to a node
 Type parts of the node name in the search field up on the right. Then select one of the alternatives and the view will pan and zoom until that node is shown. The search box also supports "Camel Case Search". E.g. Searching for "NoVM" might list names that contains text like "NodeViewModel" and "NotesViewManager".
+
+### How to enable node code comments
+For type and member nodes, the corresponding code comment ("/// comments ...") is shown in the model, if the XML documentation file for the assembly is found while parsing the assembly. To ensure that the compiler generates this XML file, open the project properties | Build page and check the "XML documentation file" checkbox and make sure that the XML file has the same name as the assembly file. 
+
+### How to enable namespace node descriptions
+.NET does not support specifying a "/// comments ..." for namespaces. However, if there is a empty class type in that name space named "NamespaceDoc" with a "///" comment, the model will show that comment for the namespace node.
 
 ## Dependency Explorer
 The model view shows dependencies between two nodes (and their sub nodes) as one line. The Dependency Explorer (DI) window can be used to investigate these dependencies in more detail.
